@@ -1,0 +1,111 @@
+body {background-color: #101C1B;
+    color: #DCE8E3;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;}
+
+header {background-color: #183A3A;
+    border-bottom: 2px solid #75B9A8;
+    padding: 45px 20px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;}
+
+header h1 {color: #F2F7F4;
+    font-size: 42px;
+    margin: 0 0 10px;
+    letter-spacing: 2px;}
+
+header p {color: #B8D0C8;
+    font-size: 16px;}
+
+nav {max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 25px;}
+
+nav a {background-color: #315E59;
+    color: #F2F7F4;
+    border: 2px solid #75B9A8;
+    border-radius: 6px;
+    padding: 12px 22px;
+    margin-right: 10px;
+    font-weight: bold;
+    text-decoration: none;
+transition: 0.9s;}
+
+nav a:hover {background-color: #8DDCC5;
+    color: #142421;}
+
+main {max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 25px;}
+
+section {background-color: #1D302E;
+    border: 2px solid #527A70;
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 45px;}
+
+section {animation: aparecer 1.2s ease;}
+
+img {width: 100%;
+    max-width: 850px;
+    display: block;
+    margin: 25px auto;
+    transition: 0.5s;}
+
+img:hover {transform: scale(1.03);
+    border-radius: 18px;}
+
+iframe {border: 2px solid #75B9A8;
+    border-radius: 12px;
+    margin: 20px 0;}
+
+@keyframes aparecer {
+    from {opacity: 0;
+        transform: translateY(30px);}
+    to {opacity: 1;
+        transform: translateY(0);}
+}
+
+
+
+section h2 {color: #F2F7F4;
+    font-size: 28px;
+    border-bottom: 1px solid #75B9A8;
+    padding-bottom: 15px;}
+
+section h3 {color: #A9C8BE;
+    font-size: 21px;
+    margin-top: 25px;}
+
+p {color: #DCE8E3;
+    font-size: 16px;
+    line-height: 2;}
+
+li {color: #DCE8E3;
+    font-size: 16px;
+    line-height: 2;}
+
+ul {padding-left: 25px;}
+
+hr {border: none;
+    border-top: 1px solid #527A70;
+    width: 85%;
+    margin: 50px auto;}
+
+img {border: 2px solid #75B9A8;
+    border-radius: 8px;}
+
+footer {background-color: #183A3A;
+    border-top: 2px solid #75B9A8;
+    padding: 30px 20px;
+    margin-top: 50px;
+    text-align: center;
+    opacity: 0.7;}
+
+footer:hover {opacity: 1;}
+
+footer p {color: #B8D0C8;
+    font-size: 14px;}

@@ -1,0 +1,198 @@
+body {
+    background-color: #101C1B;
+    color: #DCE8E3;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 25px;}
+
+h1 {
+    color: #ffffff;
+    font-size: 42px;
+    text-align: center;
+}
+
+h2 {
+    color: #ffffff;
+    font-size: 28px;
+}
+
+h3 {
+    color: #ffffff;
+    font-size: 21px;
+}
+
+p,
+li {
+    color: #DCE8E3;
+    font-size: 16px;
+    line-height: 2;
+}
+
+header {
+    background-color: #183A3A;
+    border-bottom: 2px solid #75B9A8;
+    padding: 45px 20px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+header h1 {
+    margin: 0 0 10px;
+    letter-spacing: 2px;
+}
+
+header p {
+    max-width: 700px;
+    margin: auto;
+    color: #ffffff;
+}
+
+nav {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 25px;
+}
+
+nav h2 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    color: #A9C8BE;
+}
+
+nav a {
+    background-color: #315E59;
+    color: #F2F7F4;
+    border: 1px solid #75B9A8;
+    border-radius: 6px;
+    padding: 12px 22px;
+    margin-right: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.9s;
+}
+
+main h2 {
+    background-color: #1D302E;
+    border: 1px solid #527A70;
+    border-bottom: none;
+    border-radius: 12px 12px 0 0;
+    padding: 20px 25px;
+    margin: 35px 0 0;
+    color: #F2F7F4;
+}
+
+main table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #183A3A;
+    border: 1px solid #75B9A8;
+    margin: 0 0 45px;
+}
+
+main th {
+    background-color: #315E59;
+    color: #F2F7F4;
+    padding: 14px;
+    text-align: left;
+    border: 1px solid #527A70;
+}
+
+main .imagem-receita {
+    text-align: center;
+    margin: 30px auto 45px;
+}
+
+main .imagem-receita img {width: 80%;
+    max-width: 700px;
+    border: 2px solid #75B9A8;
+    border-radius: 0;
+    transition: 0.5s;
+    animation: aparecer 1.5s ease;}
+
+main .imagem-receita img:hover {border-radius: 25px;
+    transform: scale(1.05) 
+    rotate(2deg);
+    opacity: 0.9;}
+
+main td {
+    color: #DCE8E3;
+    padding: 14px;
+    border: 1px solid #527A70;
+}
+
+tbody tr:hover {
+    background-color: #75B9A8;
+    color: #142421;
+}
+
+tbody td:hover {
+    background-color: #8DDCC5;
+    color: #142421;
+}
+
+main h3 {
+    background-color: #1D302E;
+    margin: 0;
+    padding: 15px 25px;
+    border-left: 1px solid #527A70;
+    border-right: 1px solid #527A70;
+}
+
+main ol {
+    background-color: #1D302E;
+    border: 1px solid #527A70;
+    border-top: none;
+    border-radius: 0 0 12px 12px;
+    margin: 0 0 45px;
+    padding: 20px 45px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #527A70;
+    width: 85%;
+    margin: 50px auto;
+}
+
+nav a:hover {
+    color: #142421;
+    background-color: #8DDCC5;
+}
+
+nav a:active {
+    background-color: #F2F7F4;
+}
+
+footer {
+    background-color: #183A3A;
+    border-top: 2px solid #75B9A8;
+    padding: 30px 20px;
+    margin-top: 50px;
+    text-align: center;
+    opacity: 0.7;
+}
+
+footer:hover {
+    opacity: 1;
+}
+
+footer p {
+    color: #B8D0C8;
+    margin: 0;
+    font-size: 14px;
+}
+
+@keyframes aparecer {
+    from {
+        transform: translateY(30px);}
+    to {
+        transform: translateY(0);}}
